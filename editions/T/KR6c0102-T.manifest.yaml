@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR6c0102/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0102/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛般若論會釋
+  identifiers:
+    krp: KR6c0102
+    cbeta: T40n1816
+    cbeta_old_id: T40n1816
+    authorityid: CA0001608
+    json_key: T1816
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T40/T40n1816.xml
+    old_id: T40n1816
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0102_000-T.yaml, hash: 'sha256:a088673df2edd43dfafa01dd4ed8aefd0fa4725b807592455dc46502214b4be9'}
+  - {seq: 1, filename: KR6c0102_001-T.yaml, hash: 'sha256:ad5cb9c77825df209d69ca12bf5b247cf997fab5e41566538b0e968140f53e84'}
+  - {seq: 2, filename: KR6c0102_002-T.yaml, hash: 'sha256:88fe4314cbb5d0c51d0c0c16345901b4be1b18b7c51e603e59f464ae7506c15d'}
+  - {seq: 3, filename: KR6c0102_003-T.yaml, hash: 'sha256:835e825bfe4da60657bab09a7b1acbee582bc689df2c4056d9564e756bc90dee'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0102_000-T.markers.yaml, hash: 'sha256:641318cb5224ec6cde3b9f7015cf9ddeff04de0fd9369c257245e4fa1b87d0a6'}
+  - {seq: 1, role: markers, filename: assets/KR6c0102_001-T.markers.yaml, hash: 'sha256:04ba26a2c6d60f191d98a4b9ecc542dce4fae7c619e4de2c78808fc3c3844320'}
+  - {seq: 2, role: markers, filename: assets/KR6c0102_002-T.markers.yaml, hash: 'sha256:fac9e1d0cf55f463314c96b1c526577334eb267ba984d8b25eb3901eca9bcc60'}
+  - {seq: 3, role: markers, filename: assets/KR6c0102_003-T.markers.yaml, hash: 'sha256:d0aba8793895bcce5e316ff4c1d31c3558d168a4424def1d1f23b47b08e6b4f0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0102_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 29280
+  label: 金剛般若論會釋卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0102_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 32880
+  label: 般若波羅蜜論等卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0102_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 23458
+  label: 金剛般若論會釋卷下
+  type: juan
+  level: 1
+hash: sha256:2a50a79de76fa3709995f741e9984cb907ff1dbd6fb4662868ed509ae3efc2ba
