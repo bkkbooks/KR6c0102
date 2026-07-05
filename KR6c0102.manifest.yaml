@@ -37,13 +37,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0102_000.yaml, hash: 'sha256:a088673df2edd43dfafa01dd4ed8aefd0fa4725b807592455dc46502214b4be9'}
-  - {seq: 1, filename: KR6c0102_001.yaml, hash: 'sha256:4786162a846588e91876afff9eaf16a52e41c335fb26bd67f0c9fa363f75c1c2'}
-  - {seq: 2, filename: KR6c0102_002.yaml, hash: 'sha256:cf0f3fb14ba75e33dd32c776ab0d21051a7b05f28b8f3de7801d86cb92c8b9f4'}
-  - {seq: 3, filename: KR6c0102_003.yaml, hash: 'sha256:4a8dc31435fed7e3513af61c2d7576d993eae928aa5efafa31b69e56763d2b7e'}
+  - {seq: 1, filename: KR6c0102_001.yaml, hash: 'sha256:ad5cb9c77825df209d69ca12bf5b247cf997fab5e41566538b0e968140f53e84'}
+  - {seq: 2, filename: KR6c0102_002.yaml, hash: 'sha256:88fe4314cbb5d0c51d0c0c16345901b4be1b18b7c51e603e59f464ae7506c15d'}
+  - {seq: 3, filename: KR6c0102_003.yaml, hash: 'sha256:835e825bfe4da60657bab09a7b1acbee582bc689df2c4056d9564e756bc90dee'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0102_001.markers.yaml, hash: 'sha256:43aaaf41831a0764babfdc6a6e6f0e06436ebeb02a595659ead799c61d9b4095'}
-  - {seq: 2, role: markers, filename: assets/KR6c0102_002.markers.yaml, hash: 'sha256:3f72200abf6c1d272fa8cb2f8541ac148c5d104c5d445bd6b9c49f12ef5bfbcd'}
-  - {seq: 3, role: markers, filename: assets/KR6c0102_003.markers.yaml, hash: 'sha256:050bd24cccee39449932f582c7817a3aa3befbae12df1ea5af652bd91372150f'}
+  - {seq: 0, role: markers, filename: assets/KR6c0102_000.markers.yaml, hash: 'sha256:e1f791589f41e939689e1df89a082626ed398a13807d764898cb89d0d8cea37f'}
+  - {seq: 1, role: markers, filename: assets/KR6c0102_001.markers.yaml, hash: 'sha256:d5f10b35074a0947aa5ee498ae25ed46e320444bf745fa3f500a709081ff1269'}
+  - {seq: 2, role: markers, filename: assets/KR6c0102_002.markers.yaml, hash: 'sha256:2a8ce266c0386564e384ee074a18fd4403f607c9e628647193a54e7b48f75601'}
+  - {seq: 3, role: markers, filename: assets/KR6c0102_003.markers.yaml, hash: 'sha256:5d31a6388c16948936581445b484de746cf8a35fadb16c310fd7ea1ca48c3c6a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -75,7 +76,4 @@ table_of_contents:
   label: 金剛般若論會釋卷下
   type: juan
   level: 1
-hash: sha256:cb2618ab4f5379b8fc6ffaaf2497d2634f2c70a7657676a9acf6eff80b56f01d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d42b81d46c4f048b7bd348dfc530882b2cf5b53dc2130d1cfbf432828ca24746
